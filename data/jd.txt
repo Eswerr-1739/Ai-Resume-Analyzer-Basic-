@@ -1,0 +1,14 @@
+Job Title: Junior AI / Data Analyst
+
+Responsibilities:
+- Analyze large datasets using Python, Pandas, and SQL
+- Build data pipelines and dashboards in Power BI
+- Work with machine learning models to extract insights
+- Implement Generative AI and NLP solutions for business applications
+- Collaborate with cross-functional teams to deliver actionable insights
+
+Requirements:
+- Strong skills in Python, SQL, and Pandas
+- Experience with Power BI and data visualization
+- Understanding of machine learning and AI concepts
+- Excellent analytical and problem-solving abilities
